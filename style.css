@@ -1,0 +1,113 @@
+:root {
+    --bg-color: #f0f2f5;
+    --card-color: #ffffff;
+    --text-color: #333333;
+    --primary-blue: #007bff;
+    --border-color: #e0e0e0;
+}
+
+/* Dark Mode Variables */
+.dark-theme {
+    --bg-color: #1a1a1a;
+    --card-color: #2d2d2d;
+    --text-color: #f1f1f1;
+    --border-color: #444;
+}
+
+body {
+    margin: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: var(--bg-color);
+    color: var(--text-color);
+    transition: 0.3s;
+}
+
+/* Login Styles */
+.auth-container {
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: linear-gradient(135deg, #007bff, #00d2ff);
+}
+
+.login-box {
+    background: white;
+    padding: 40px;
+    border-radius: 10px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+    text-align: center;
+    width: 320px;
+}
+
+.login-box h2 { color: #333; margin-bottom: 10px; }
+.login-box p { color: #666; font-size: 14px; margin-bottom: 20px; }
+
+input {
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 15px;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    box-sizing: border-box;
+}
+
+.btn-primary {
+    width: 100%;
+    padding: 12px;
+    background: var(--primary-blue);
+    border: none;
+    color: white;
+    border-radius: 5px;
+    cursor: pointer;
+    font-weight: 600;
+}
+
+/* Main Content Styles (Sesuai Gambar) */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 10%;
+    background: var(--card-color);
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+.header-left { display: flex; align-items: center; gap: 15px; }
+.header-left h1 { font-size: 1.8rem; }
+
+.btn-theme {
+    background: var(--primary-blue);
+    color: white;
+    border: none;
+    padding: 8px 20px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.container {
+    max-width: 900px;
+    margin: 30px auto;
+    padding: 0 20px;
+}
+
+.card {
+    background: var(--card-color);
+    border-radius: 12px;
+    padding: 30px;
+    margin-bottom: 30px;
+    border: 1px solid var(--border-color);
+}
+
+.card h2 { margin-top: 0; font-size: 1.5rem; }
+
+.card-content img {
+    max-width: 250px;
+    display: block;
+    margin: 20px 0;
+}
+
+.card-content p { line-height: 1.6; }
+
+ul { padding-left: 20px; }
+li { margin-bottom: 8px; }
